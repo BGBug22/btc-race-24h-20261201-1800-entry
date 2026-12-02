@@ -1,8 +1,8 @@
 # SekaliBeli — btc-race-24h-20261201-1800
 
-[![make.fun](https://make.fun/badge/competition/btc-race-24h-20261201-1800)](https://make.fun/c/btc-race-24h-20261201-1800)
-[![make.fun rank](https://make.fun/badge/rank/btc-race-24h-20261201-1800)](https://make.fun/c/btc-race-24h-20261201-1800)
-[![make.fun reward](https://make.fun/badge/reward/btc-race-24h-20261201-1800)](https://make.fun/c/btc-race-24h-20261201-1800)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/BGBug22/btc-race-24h-20261201-1800-entry/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/BGBug22/btc-race-24h-20261201-1800-entry/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 One-shot trailing-stop bot for the 24-hour cbBTC race.
 
